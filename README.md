@@ -4,7 +4,7 @@ A to-do mobile application built with React Native and Expo.
 
 ## About The Project
 
-A React Native to-do app (Expo 47).
+A React Native to-do app (Expo SDK 58).
 
 ### Built With
 
